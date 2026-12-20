@@ -1,0 +1,15 @@
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/bin/Debug/net10.0/MediCore.Contracts.deps.json
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/bin/Debug/net10.0/MediCore.Contracts.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/bin/Debug/net10.0/MediCore.Contracts.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.AssemblyInfoInputs.cache
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.AssemblyInfo.cs
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.csproj.CoreCompileInputs.cache
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/refint/MediCore.Contracts.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/ref/MediCore.Contracts.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/bin/Debug/net10.0/MediCore.Domain.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/bin/Debug/net10.0/MediCore.Domain.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.Contracts.csproj.AssemblyReference.cache
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Contracts/obj/Debug/net10.0/MediCore.F98A1EB8.Up2Date

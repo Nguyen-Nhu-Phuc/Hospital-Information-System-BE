@@ -1,0 +1,17 @@
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Application.deps.json
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Application.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Application.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Contracts.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Domain.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Domain.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/bin/Debug/net10.0/MediCore.Contracts.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.csproj.AssemblyReference.cache
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.AssemblyInfoInputs.cache
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.AssemblyInfo.cs
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.csproj.CoreCompileInputs.cache
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.03C07B97.Up2Date
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/refint/MediCore.Application.dll
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/MediCore.Application.pdb
+/Users/nhuphuc/Projects/Hospital Information System/backend/src/MediCore.Application/obj/Debug/net10.0/ref/MediCore.Application.dll

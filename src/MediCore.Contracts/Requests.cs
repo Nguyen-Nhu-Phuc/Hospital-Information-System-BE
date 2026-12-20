@@ -1,0 +1,22 @@
+namespace MediCore.Contracts;
+
+public sealed record LoginRequest(string Email, string Password);
+public sealed record RefreshRequest(string RefreshToken);
+public sealed record AuthResponse(string AccessToken, string RefreshToken, DateTimeOffset ExpiresAt);
+public sealed record ChangePasswordRequest(string CurrentPassword, string NewPassword);
+public sealed record CreateUserRequest(string Email, string Password, string Role, Guid? DepartmentId);
+public sealed record UserStateRequest(bool IsActive);
+public sealed record AdminResetPasswordRequest(string NewPassword);
+public sealed record SetUserRolesRequest(IReadOnlyList<string> Roles);
+public sealed record SetRolePermissionsRequest(IReadOnlyList<string> Permissions);
+public sealed record DepartmentRequest(string Code, string Name, bool IsActive = true);
+public sealed record DepartmentResponse(Guid Id, string Code, string Name, bool IsActive);
+public sealed record EmployeeRequest(Guid DepartmentId, string Code, string FullName, Guid? UserId);
+public sealed record EmployeeUpdateRequest(Guid DepartmentId, string Code, string FullName, Guid? UserId, bool IsActive);
+public sealed record EmployeeResponse(Guid Id, Guid DepartmentId, string Code, string FullName, Guid? UserId, bool IsActive);
+public sealed record DoctorRequest(Guid EmployeeId, string LicenseNumber, string Specialty);
+public sealed record DoctorResponse(Guid Id, Guid EmployeeId, string LicenseNumber, string Specialty);
+public sealed record ServiceRequest(string Code, string Name);
+public sealed record ServiceUpdateRequest(string Code, string Name, bool IsActive);
+public sealed record PriceRequest(decimal Amount, DateTimeOffset EffectiveFrom, DateTimeOffset? EffectiveTo);
+public sealed record Page<T>(IReadOnlyList<T> Items, int PageNumber, int PageSize, int Total);
